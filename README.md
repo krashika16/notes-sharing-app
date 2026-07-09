@@ -62,4 +62,4 @@ http://localhost:8080
 
 ## 👩‍💻 Author
 
-Krashika Shukla
+**Krashika Shukla**
